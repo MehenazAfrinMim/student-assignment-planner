@@ -60,21 +60,18 @@ The prototype also handles two alternative outcomes:
 
 
 
+
 \### 3. Testing
 
+Seven automated unit tests were executed successfully:
 
-
-Four automated unit tests were executed successfully:
-
-\- Incomplete assignment triggers a warning check.
-
-\- Completed assignment skips the warning.
-
-\- Triggering without a warning time raises an error.
-
-\- Invalid warning-time input raises an error.
-
-
+- Incomplete assignment triggers a warning check.
+- Completed assignment skips the warning.
+- Triggering without a warning time raises an error.
+- Invalid warning-time input raises an error.
+- Successful notification status is recorded.
+- Failed notification status is recorded.
+- Skipped notification status is recorded.
 
 The main workflow, notification failure, and completed-assignment scenarios were also tested manually.
 
